@@ -21,6 +21,7 @@ This framework provides automated testing for the coworking space management sit
 - Run tests with UI mode: `npm run test:ui`
 - Debug tests: `npm run test:debug`
 - View test report: `npm run report`
+- Run the member login test: set `NEXUDUS_MEMBER_EMAIL` and `NEXUDUS_MEMBER_PASSWORD`, then run `npx playwright test tests/login.spec.ts`
 
 ## Project Structure
 
